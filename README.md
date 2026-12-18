@@ -1,52 +1,70 @@
 <h1 align="center">Hi 👋, I'm Habib Ullah</h1>
-<h3 align="center">Frontend Developer | React • Next.js • Angular • Firebase</h3>
+<h3 align="center">Frontend Developer | WordPress Developer | AI Automation</h3>
 
 <p align="center">
-  Building fast, responsive and user-friendly web applications.
+  Building fast, responsive web experiences with React, Next.js and WordPress, and automating workflows with n8n and Zapier.<br/>
+  📍 Lahore, Pakistan · 🟢 Open to work (Remote / Hybrid / On-site)
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/habibullah1498/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:habibullahu428@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://instagram.com/habibullah_08"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🔭 Currently building modern web apps with **React, Next.js, Angular and Firebase**, focused on responsive and scalable UI
-- 🌱 Learning advanced **TypeScript**, Next.js features and frontend best practices
-- 🤝 Open to collaborating on frontend and full-stack projects
-- 🛠️ Looking to grow in backend integrations, performance optimization and scalable architecture
-- 💬 Ask me about React, JavaScript, Tailwind CSS, Firebase, Angular and UI development
-- ⚡ Fun fact: I enjoy turning ideas into clean, user-friendly web experiences
+Frontend developer with hands-on experience building responsive interfaces in **React, Next.js and Angular**, and e-commerce websites in **WordPress**. I also build **AI automation workflows** using n8n and Zapier to remove repetitive manual work.
+
+- 🔭 Building modern web apps with React, Next.js and Firebase
+- 🛒 Developing e-commerce websites with WordPress
+- 🤖 Automating business workflows with n8n and Zapier
+- 🌱 Learning advanced TypeScript and Next.js features
+- 💬 Ask me about React, Angular, WordPress, Tailwind CSS and automation
+
+---
+
+## 💼 Experience
+
+**WordPress Developer — Kode X Labs** · [Start date] – Present
+- Develop and maintain e-commerce websites using WordPress
+- [Ek achievement likho, jaise: "Improved page speed of X store by Y%"]
+- [Ek aur point: jaise custom theme, WooCommerce, plugin work]
 
 ---
 
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,next,angular,tailwind,firebase,supabase,html,css,cpp,wordpress,git,github,npm&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,next,angular,tailwind,wordpress,firebase,supabase,git,github&perline=6" alt="Tech Stack" />
 </p>
 
----
-
-## 📊 GitHub Stats
-
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Habibullah1498&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Habibullah1498&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier"/>
 </p>
 
 ---
 
 ## 📌 Featured Projects
 
-Check my pinned repositories above for live projects and demos.
+| Project | Description | Tech | Links |
+|---|---|---|---|
+| **SmartOps** | [Ek line: ye kya karta hai] | [React, Firebase] | [Code](https://github.com/Habibullah1498/smartops) · [Live Demo](LINK) |
+| **Amazon Clone** | Amazon-style e-commerce UI with product pages and cart | React, JavaScript | [Code](https://github.com/Habibullah1498/amazon-rebuild) · [Live Demo](LINK) |
+| **[WordPress / e-commerce site]** | [Kode X Labs ka koi public kaam] | WordPress, WooCommerce | [Live Site](LINK) |
 
 ---
 
-<p align="center">
-  <i>Thanks for visiting my profile! ⭐ Feel free to connect.</i>
+## 🎓 Education
+
+**[Degree name]** — Lahore Leads University, City Campus · [Year]
+
+---
+
+## 📊 Top Languages
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Habibullah1498&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
