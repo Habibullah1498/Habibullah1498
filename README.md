@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Azizullah</h1>
+<h1 align="center">Hi 👋, I'm Habib Ullah</h1>
 <h3 align="center">Frontend Developer | React • Next.js • Angular • Firebase</h3>
 
 <p align="center">
