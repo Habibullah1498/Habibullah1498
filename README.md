@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Habib Ullah</h1>
-<h3 align="center">Frontend Developer | WordPress Developer | AI Automation</h3>
+<h3 align="center">AI Automation Engineer | Full Stack Developer</h3>
 
 <p align="center">
-  Building fast, responsive web experiences with React, Next.js and WordPress, and automating workflows with n8n and Zapier.<br/>
+  Building web applications with React, Next.js and WordPress, and automating business workflows with n8n and Zapier.<br/>
   📍 Lahore, Pakistan · 🟢 Open to work (Remote / Hybrid / On-site)
 </p>
 
@@ -15,22 +15,26 @@
 
 ## 👨‍💻 About Me
 
-Frontend developer with hands-on experience building responsive interfaces in **React, Next.js and Angular**, and e-commerce websites in **WordPress**. I also build **AI automation workflows** using n8n and Zapier to remove repetitive manual work.
+AI Automation Engineer and Full Stack Developer with experience in **React, Next.js, Angular and WordPress**. I build responsive web applications and e-commerce websites, and design **AI automation workflows** using n8n and Zapier to remove repetitive manual work.
 
-- 🔭 Building modern web apps with React, Next.js and Firebase
-- 🛒 Developing e-commerce websites with WordPress
-- 🤖 Automating business workflows with n8n and Zapier
+- 🤖 Building AI automation workflows with n8n and Zapier
+- 🔭 Developing full stack web apps with React, Next.js and Firebase
+- 🛒 Experienced in WordPress and e-commerce development
 - 🌱 Learning advanced TypeScript and Next.js features
-- 💬 Ask me about React, Angular, WordPress, Tailwind CSS and automation
+- 💬 Ask me about automation, React, Angular, WordPress and Tailwind CSS
 
 ---
 
 ## 💼 Experience
 
-**WordPress Developer — Kode X Labs** · [Start date] – Present
-- Develop and maintain e-commerce websites using WordPress
-- [Ek achievement likho, jaise: "Improved page speed of X store by Y%"]
-- [Ek aur point: jaise custom theme, WooCommerce, plugin work]
+### AI Automation Engineer & Full Stack Developer — Kode X Labs
+**2025 – Present**
+- Design and build AI automation workflows using n8n and Zapier
+- Develop full stack web applications using React, Next.js, Angular and Firebase
+
+### WordPress Developer — Kode X Labs
+**2024 – 2025**
+- Built and maintained e-commerce websites using WordPress
 
 ---
 
@@ -51,9 +55,8 @@ Frontend developer with hands-on experience building responsive interfaces in **
 
 | Project | Description | Tech | Links |
 |---|---|---|---|
-| **SmartOps** | [Ek line: ye kya karta hai] | [React, Firebase] | [Code](https://github.com/Habibullah1498/smartops) · [Live Demo](LINK) |
+| **SmartOps** | [One-line description] | [e.g. React, Firebase] | [Code](https://github.com/Habibullah1498/smartops) · [Live Demo](LINK) |
 | **Amazon Clone** | Amazon-style e-commerce UI with product pages and cart | React, JavaScript | [Code](https://github.com/Habibullah1498/amazon-rebuild) · [Live Demo](LINK) |
-| **[WordPress / e-commerce site]** | [Kode X Labs ka koi public kaam] | WordPress, WooCommerce | [Live Site](LINK) |
 
 ---
 
