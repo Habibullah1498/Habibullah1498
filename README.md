@@ -40,29 +40,58 @@ AI Automation Engineer and Full Stack Developer with experience in **React, Next
 
 ## 🛠️ Tech Stack
 
+**Languages**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,next,angular,tailwind,wordpress,firebase,supabase,git,github&perline=6" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,cpp&perline=6" alt="Languages" />
 </p>
+
+**Frontend & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,next,angular,tailwind&perline=6" alt="Frontend" />
+</p>
+
+**CMS & E-Commerce**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=wordpress&perline=6" alt="CMS" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase,supabase&perline=6" alt="Backend" />
+</p>
+
+**AI & Automation**
 
 <p>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier"/>
 </p>
 
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,npm,pnpm&perline=6" alt="Tools" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+</p>
+
 ---
 
 ## 📌 Featured Projects
 
-| Project | Description | Tech | Links |
-|---|---|---|---|
-| **SmartOps** | [One-line description] | [e.g. React, Firebase] | [Code](https://github.com/Habibullah1498/smartops) · [Live Demo](LINK) |
-| **Amazon Clone** | Amazon-style e-commerce UI with product pages and cart | React, JavaScript | [Code](https://github.com/Habibullah1498/amazon-rebuild) · [Live Demo](LINK) |
+| Project | Description | Code |
+|---|---|---|
+| **SmartOps** | Web application project | [View Code](https://github.com/Habibullah1498/smartops) |
+| **Amazon Clone** | Amazon-style e-commerce web app built with JavaScript | [View Code](https://github.com/Habibullah1498/amazon-rebuild) |
 
 ---
 
 ## 🎓 Education
 
-**[Degree name]** — Lahore Leads University, City Campus · [Year]
+**Lahore Leads University, City Campus**
 
 ---
 
@@ -70,4 +99,10 @@ AI Automation Engineer and Full Stack Developer with experience in **React, Next
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Habibullah1498&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+<p align="center">
+  <i>Thanks for visiting my profile! Feel free to connect.</i>
 </p>
